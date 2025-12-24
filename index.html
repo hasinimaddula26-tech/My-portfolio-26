@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maddula Hasini | Futuristic Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="canvas-container"></div>
+    <div id="cursor"></div>
+    <div id="cursor-blur"></div>
+
+    <nav>
+        <div class="logo">MH<span class="dot">.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="home">
+            <div class="hero-content">
+                <div class="glitch-wrapper">
+                    <h1 class="glitch" data-text="MADDULA HASINI">MADDULA HASINI</h1>
+                </div>
+                <p class="subtitle">CSE Student & Future Tech Architect</p>
+                <div class="cta-group">
+                    <a href="#projects" class="btn primary">View Projects</a>
+                    <a href="#contact" class="btn secondary">Contact Me</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2 class="section-title">01. About <span class="highlight">Me</span></h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Second-year CSE student (CGPA 9.5+) with a passion for solving real-world problems. I bridge the
+                        gap between complex algorithms and user-centric design.</p>
+                    <p>Currently exploring Enterprise tools (ServiceNow, Salesforce) while mastering Full Stack
+                        Development and AI.</p>
+                    <ul class="stats">
+                        <li><span>9.5+</span>CGPA</li>
+                        <li><span>5+</span>Projects</li>
+                        <li><span>3+</span>Internships</li>
+                    </ul>
+                </div>
+                <div class="education-card">
+                    <h3>Education</h3>
+                    <div class="edu-item">
+                        <span class="year">2024-2028</span>
+                        <h4>B.Tech CSE</h4>
+                        <p>Pragati Engineering College</p>
+                    </div>
+                    <div class="edu-item">
+                        <span class="year">2022-2024</span>
+                        <h4>Intermediate</h4>
+                        <p>Pragati Vidyalaya College</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2 class="section-title">02. Tech <span class="highlight">Arsenal</span></h2>
+            <div class="skills-container">
+                <!-- Skills will be populated by JS or static tags -->
+                <div class="skill-category">
+                    <h3>Languages</h3>
+                    <div class="tags">
+                        <span>Java (OOP)</span>
+                        <span>C & C++</span>
+                        <span>Python</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Web & Tools</h3>
+                    <div class="tags">
+                        <span>React</span>
+                        <span>HTML5/CSS3</span>
+                        <span>Git/GitHub</span>
+                        <span>VS Code</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Emerging Tech</h3>
+                    <div class="tags">
+                        <span>AI/ML Basics</span>
+                        <span>Android Studio</span>
+                        <span>ServiceNow</span>
+                        <span>Salesforce</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2 class="section-title">03. XP <span class="highlight">Timeline</span></h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2025</div>
+                    <div class="timeline-content">
+                        <h3>Palo-Alto Cybersecurity Intern</h3>
+                        <p>Gained deep knowledge in network security, threat detection, and cybersecurity tools.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2025</div>
+                    <div class="timeline-content">
+                        <h3>Google Android App Developer Intern</h3>
+                        <p>Mastered Android Studio, Kotlin, basic SQL, and mobile app development lifecycles.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Sep 2024</div>
+                    <div class="timeline-content">
+                        <h3>Google AIML Virtual Intern</h3>
+                        <p>Learned machine learning basics, Python, and applied AI concepts in real-world scenarios.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2 class="section-title">04. Selected <span class="highlight">Works</span></h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="card-content">
+                        <h3>Smart-Yatra</h3>
+                        <p>Hackathon Winner. Full stack tourism platform with AI chatbot, GPS tracking, and IoT sensor
+                            integration.</p>
+                        <div class="tech-stack">
+                            <span>React</span><span>Node</span><span>IoT</span><span>AI</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="card-content">
+                        <h3>Voice Form Fiiling</h3>
+                        <p>Python-based automation using SpeechRecognition and PyAudio with Tkinter GUI.</p>
+                        <div class="tech-stack">
+                            <span>Python</span><span>Tkinter</span><span>Speech API</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="card-content">
+                        <h3>Library System</h3>
+                        <p>JavaFX & GUI based management system for efficient library operations.</p>
+                        <div class="tech-stack">
+                            <span>Java</span><span>JavaFX</span><span>SQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="achievements">
+            <h2 class="section-title">05. Honors & <span class="highlight">Certs</span></h2>
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <h3>Academic Topper</h3>
+                    <p>Consistently topped in 10th, Intermediate, and B.Tech First Year (CGPA 9.55+).</p>
+                </div>
+                <div class="achievement-card">
+                    <h3>Hackathon Winner</h3>
+                    <p>Smart-Yatra Project. Quantum Valley Hackathon & internal hackathon prize winner.</p>
+                </div>
+                <div class="achievement-card">
+                    <h3>Certifications</h3>
+                    <ul>
+                        <li>Oracle Cloud Gen AI Professional</li>
+                        <li>Azure AI Fundamentals</li>
+                        <li>NPTEL Java (95%)</li>
+                        <li>Salesforce AgentBlazer Champion</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2 class="section-title">06. Get in <span class="highlight">Touch</span></h2>
+            <div class="contact-wrapper">
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" required placeholder=" ">
+                        <label for="name">Your Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required placeholder=" ">
+                        <label for="email">Your Email</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" required placeholder=" " rows="5"></textarea>
+                        <label for="message">Your Message</label>
+                    </div>
+                    <button type="submit" class="btn primary">Send Transmission</button>
+                </form>
+
+                <div class="contact-info">
+                    <div class="social-links centered">
+                        <a href="https://linkedin.com/in/maddula-hasini-074274320" target="_blank">LinkedIn</a>
+                        <a href="https://github.com/hasinimaddula26-tech" target="_blank">GitHub</a>
+                        <a href="https://leetcode.com/u/Hasinimaddula" target="_blank">LeetCode</a>
+                    </div>
+                    <p style="margin-top: 2rem; font-size: 0.9rem; color: var(--text-secondary);">or email directly: <a
+                            href="mailto:hasinimaddula26@gmail.com"
+                            style="color:var(--neon-cyan); text-decoration:none;">hasinimaddula26@gmail.com</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Project Modal -->
+    <div id="modal-overlay" class="modal-overlay">
+        <div class="modal-content">
+            <button id="close-modal" class="close-btn">&times;</button>
+            <h2 id="modal-title">Project Title</h2>
+            <div class="modal-body">
+                <p id="modal-desc">Project description goes here...</p>
+                <div class="modal-tech" id="modal-tech">
+                    <!-- Tech tags -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Designed & Built by Maddula Hasini | 2025</p>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+</body>
+
+</html>
